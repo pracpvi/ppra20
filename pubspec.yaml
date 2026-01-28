@@ -1,0 +1,42 @@
+name: ppra_nova
+description: PPRA Rules app (offline-first) with search, updates, compare, and tender tracker.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  google_fonts: ^6.2.1
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5+1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.5
+  share_plus: ^10.1.4
+  url_launcher: ^6.3.2
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/meta/library.json
+    - assets/meta/update_sources.json
+    - assets/rules/
+    - assets/branding/icon.png
+    - assets/branding/icon_fg.png
+
+flutter_icons:
+  android: true
+  ios: false
+  image_path: assets/branding/icon.png
+  adaptive_icon_foreground: assets/branding/icon_fg.png
+  adaptive_icon_background: "#0A2140"

@@ -1,0 +1,27 @@
+{
+  "federal_ppra": {
+    "name": "Federal PPRA",
+    "updateUrl": "",
+    "source": "Bundled"
+  },
+  "punjab_ppra": {
+    "name": "Punjab PPRA",
+    "updateUrl": "",
+    "source": "Bundled"
+  },
+  "sindh_sppra": {
+    "name": "Sindh SPPRA",
+    "updateUrl": "",
+    "source": "Bundled"
+  },
+  "kp_kppra": {
+    "name": "Khyber Pakhtunkhwa KPPRA",
+    "updateUrl": "",
+    "source": "Bundled"
+  },
+  "balochistan_bppra": {
+    "name": "Balochistan BPPRA",
+    "updateUrl": "",
+    "source": "Bundled"
+  }
+}

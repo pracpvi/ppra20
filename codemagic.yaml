@@ -1,0 +1,39 @@
+workflows:
+  android-release:
+    name: Android Release APK
+    max_build_duration: 60
+    environment:
+      flutter: stable
+    scripts:
+      - name: Ensure Android platform exists
+        script: |
+          set -e
+          if [ ! -d "android" ]; then
+            flutter create . --platforms=android --org com.procure.nova
+          fi
+          # Set app label
+          if [ -f "android/app/src/main/AndroidManifest.xml" ]; then
+            sed -i.bak 's/android:label="[^"]*"/android:label="ProcureNova"/' android/app/src/main/AndroidManifest.xml || true
+          fi
+      - name: Get dependencies
+        script: |
+          set -e
+          flutter pub get
+      - name: Generate app icons
+        script: |
+          set -e
+          dart run flutter_launcher_icons || true
+      - name: Run analyzer (non-fatal warnings)
+        script: |
+          set -e
+          flutter analyze --no-fatal-warnings --no-fatal-infos
+      - name: Build release APK
+        script: |
+          set -e
+          flutter build apk --release
+      - name: Copy artifact
+        script: |
+          set -e
+          cp build/app/outputs/flutter-apk/app-release.apk ProcureNova_release.apk
+    artifacts:
+      - ProcureNova_release.apk

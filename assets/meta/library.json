@@ -1,0 +1,7 @@
+{
+  "libraryName": "PPRA Navigator",
+  "contentVersion": "2026-01-26",
+  "source": "Bundled offline assets",
+  "notes": "Offline-first PPRA rules library (Federal + Provinces). Verify compliance-critical decisions with official PPRA notifications/publications.",
+  "description": "Federal + Provincial PPRA rules, offline-first search, bookmarks, comparisons and tools."
+}
